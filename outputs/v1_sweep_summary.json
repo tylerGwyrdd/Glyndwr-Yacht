@@ -1,0 +1,26 @@
+{
+  "total_cells": 24,
+  "converged_cells": 9,
+  "pass_rate": 0.375,
+  "runtime_s": 139.82024939999974,
+  "runtime_target_s": 120.0,
+  "meets_runtime_target": false,
+  "meets_pass_rate_target": false,
+  "grid": {
+    "tws_kn": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "twa_deg": [
+      45,
+      60,
+      75,
+      90,
+      120,
+      150
+    ]
+  },
+  "results_csv": "outputs\\v1_sweep_results.csv"
+}
